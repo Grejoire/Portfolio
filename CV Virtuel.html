@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grégoire Philippi — Étudiant Ingénieur Systèmes Énergétiques & Logiciel</title>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --primary: #0f3d66;
+            --accent: #0284c7;
+            --border: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+        header {
+            background: var(--primary);
+            color: #ffffff;
+            padding: 2.5rem 2rem;
+            border-radius: 10px 10px 0 0;
+        }
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+        header .subtitle {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            margin-bottom: 1.25rem;
+        }
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .links a {
+            display: inline-block;
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.14);
+            text-decoration: none;
+            padding: 0.4rem 0.9rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+        .links a:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+        main {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-top: none;
+            border-radius: 0 0 10px 10px;
+            padding: 2rem;
+        }
+        section {
+            margin-bottom: 2rem;
+        }
+        section:last-child {
+            margin-bottom: 0;
+        }
+        h2 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 0.4rem;
+            margin-bottom: 1rem;
+        }
+        .highlight-box {
+            background: #f0f9ff;
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.25rem;
+            border-radius: 0 6px 6px 0;
+            font-size: 0.98rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1rem;
+        }
+        .card {
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem 1.15rem;
+            background: #ffffff;
+        }
+        .card h3 {
+            font-size: 1rem;
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+        }
+        .card p, .card ul {
+            font-size: 0.92rem;
+            color: var(--text);
+        }
+        .card ul {
+            padding-left: 1.1rem;
+        }
+        .timeline-item {
+            margin-bottom: 1.1rem;
+            padding-left: 1rem;
+            border-left: 2px solid var(--border);
+        }
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+        .timeline-item h3 {
+            font-size: 1rem;
+            color: var(--text);
+        }
+        .timeline-meta {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 0.25rem;
+        }
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+        .tag {
+            background: #e2e8f0;
+            color: var(--text);
+            font-size: 0.82rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 999px;
+        }
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-top: 1.5rem;
+        }
+        @media (max-width: 600px) {
+            body { padding: 1rem 0.5rem; }
+            header { padding: 1.75rem 1.25rem; }
+            main { padding: 1.25rem; }
+            header h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Grégoire Philippi</h1>
+            <div class="subtitle">Étudiant Ingénieur (Master 1) — Systèmes Énergétiques, Réseaux & Logiciel</div>
+            <div class="links">
+                <a href="https://www.linkedin.com/in/grégoire-philippi-b1231a457/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:gregoire.philippi@gmail.com">Contact e-mail</a>
+                <a href="https://github.com/Grejoire" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </header>
+
+        <main>
+            <section>
+                <h2>À propos & Objectif</h2>
+                <div class="highlight-box">
+                    Étudiant en Master 1 à l'ISEN Brest (parcours orienté énergie), je m'intéresse aux énergies renouvelables, aux réseaux intelligents (smart grids), à la fusion nucléaire et à l'intégration logicielle des systèmes techniques. Je recherche un <strong>stage d'ingénieur de 4 mois (mai–août 2027)</strong> en France ou à l'international (Irlande, Danemark, Royaume-Uni), ainsi qu'une <strong>alternance en France pour l'année 2027–2028</strong>.
+                </div>
+            </section>
+
+            <section>
+                <h2>Compétences techniques</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Programmation & Logiciel</h3>
+                        <ul>
+                            <li>C, Java (Swing, JDBC)</li>
+                            <li>Python, R, MATLAB</li>
+                            <li>Linux / Bash, SQL</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Électronique & Embarqué</h3>
+                        <ul>
+                            <li>Conception de cartes électroniques</li>
+                            <li>STM32</li>
+                            <li>Traitement du signal & modélisation</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Web & Données</h3>
+                        <ul>
+                            <li>HTML / CSS, JavaScript, PHP</li>
+                            <li>Exploitation de données</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Formation & Engagements</h2>
+                <div class="timeline-item">
+                    <h3>ISEN Brest — Diplôme d'Ingénieur (Master 1, DP Énergie)</h3>
+                    <div class="timeline-meta">Brest, France · En cours</div>
+                    <p>Formation généraliste en ingénierie, systèmes énergétiques, électronique et informatique. Projets collectifs en développement logiciel, cartes électroniques et analyse de données.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Heriot-Watt University — Semestre d'échange académique</h3>
+                    <div class="timeline-meta">Édimbourg, Écosse · Janvier – Juin 2027</div>
+                    <p>Mobilité internationale orientée ingénierie énergétique et approfondissement en environnement anglophone (certification Cambridge B2).</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Gendarmerie nationale — Réserviste opérationnel</h3>
+                    <div class="timeline-meta">Brigadier-Chef de réserve · Environ 2 mois / an</div>
+                    <p>Missions opérationnelles en brigade : adaptabilité, rigueur, travail en équipe et gestion de situations exigeantes.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Projets représentatifs</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Exploitation de données AIS</h3>
+                        <p>Traitement et analyse de flux de données maritimes AIS dans le cadre d'un projet d'ingénierie.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Conception électronique & embarqué</h3>
+                        <p>Réalisation de cartes électroniques et programmation associée pour des systèmes numériques.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Développement d'applications & Web</h3>
+                        <p>Conception de sites web et d'interfaces logicielles avec vérification et correction méthodique.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Savoir-être & Valeurs</h2>
+                <div class="tags">
+                    <span class="tag">Rigueur</span>
+                    <span class="tag">Fiabilité & sécurité</span>
+                    <span class="tag">Adaptabilité</span>
+                    <span class="tag">Esprit d'équipe</span>
+                    <span class="tag">Curiosité</span>
+                    <span class="tag">Utilité collective</span>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            Grégoire Philippi · Portfolio / CV virtuel · 2026
+        </footer>
+    </div>
+</body>
+</html>
